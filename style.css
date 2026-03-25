@@ -1,0 +1,22 @@
+/* Genel Ayarlar */
+body {
+    transition: background-color 0.3s, color 0.3s;
+    font-family: sans-serif;
+    background-color: white;
+    color: black;
+}
+
+/* Butonu sağ üste sabitleme */
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Karanlık Mod Renkleri */
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: white;
+}
